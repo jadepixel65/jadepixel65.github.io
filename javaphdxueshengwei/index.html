@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>javaphd学生_学生高清影视观看指南_便携设备校园影音资源</title>
+<meta name="description" content="javaphd学生专栏：面向学生群体的高清影视观看指南，涵盖便携设备适配、校园网络环境、片单推荐与观影习惯解析，帮助学生安全高效获取影音体验。">
+<meta name="keywords" content="javaphd学生,javaphd高清,学生观影指南,校园影音,便携设备">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/javaphd-student/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="javaphd学生_学生高清影视观看指南_便携设备校园影音资源">
+<meta property="og:description" content="面向学生群体的高清影视观看指南，涵盖便携设备适配、校园网络环境与观影习惯解析。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#3f7cac;
+  --accent:#f2a65a;
+  --ink:#1b2432;
+  --ink-2:#4a5468;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,56,97,.10);
+  --shadow-lg:0 14px 38px rgba(31,56,97,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem clamp(1rem,3vw,2rem);
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.3px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  text-decoration:none;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  color:var(--ink);border-radius:10px;padding:.42rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .72rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:#eaf1fa;color:var(--brand);text-decoration:none}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#20304e 0%,#2f4b7c 45%,#3f7cac 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,166,90,.34),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;max-width:1180px;margin:0 auto;
+  padding:clamp(2.6rem,7vw,5rem) clamp(1rem,3vw,2rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.4px;
+}
+.hero p{color:#dce6f5;margin:0 0 1.5rem;max-width:46ch}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.42rem;color:var(--accent)}
+.hero-stats span{font-size:.84rem;color:#c5d4e8}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#33240c;box-shadow:0 8px 20px rgba(242,166,90,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,166,90,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.28);
+  box-shadow:0 22px 48px rgba(0,0,0,.32);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* Sections */
+main{display:block}
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.3rem,5.5vw,4.2rem) clamp(1rem,3vw,2rem)}
+.section-head{margin-bottom:1.8rem;max-width:72ch}
+.section-head h2{
+  font-size:clamp(1.35rem,2.7vw,1.85rem);margin:0 0 .55rem;line-height:1.4;color:var(--brand);
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:3px;background:var(--accent);margin-top:.7rem;
+}
+.section-head p{color:var(--ink-2);margin:.6rem 0 0}
+.alt{background:#eef3fa}
+
+/* Cards grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c6d6ec}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,36,50,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem;line-height:1.7}
+.card-meta{display:flex;gap:.7rem;align-items:center;font-size:.8rem;color:#7a869c;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.chip{
+  background:#eef3fa;color:var(--brand-2);border-radius:999px;padding:.1rem .6rem;font-size:.76rem;font-weight:600;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(63,124,172,.18)}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-hint{color:var(--ink-2);font-size:.92rem;padding:.6rem 0}
+
+/* Article list */
+.article-wide{
+  display:grid;grid-template-columns:280px 1fr;gap:1.3rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:box-shadow .22s,transform .22s;margin-bottom:1.15rem;
+}
+.article-wide:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+.article-wide img{height:100%;min-height:180px;object-fit:cover}
+.article-wide .body{padding:1.15rem 1.3rem;display:flex;flex-direction:column;gap:.55rem}
+.article-wide h3{margin:0;font-size:1.12rem}
+.article-wide .body p{margin:0;color:var(--ink-2);font-size:.93rem}
+.article-wide .meta{font-size:.8rem;color:#7a869c;display:flex;gap:.8rem;flex-wrap:wrap;margin-top:auto}
+
+/* Feature list */
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.feature .num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:700;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;margin-bottom:.75rem;
+}
+.feature h3{margin:0 0 .45rem;font-size:1.02rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* Stats band */
+.band{
+  background:linear-gradient(120deg,#22324f,#33517f);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--accent)}
+.band span{font-size:.86rem;color:#c8d6ea}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:.9rem}
+.step{
+  counter-increment:step;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.2rem 1rem 3.4rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  content:counter(step);position:absolute;left:1rem;top:1.05rem;width:28px;height:28px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:700;display:grid;place-items:center;
+}
+.step h3{margin:0 0 .3rem;font-size:1rem}
+.step p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.98rem;font-weight:600;
+  color:var(--ink);padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;align-items:center;
+}
+.faq-q:hover{background:#f2f6fc}
+.faq-q .icon{flex:0 0 auto;color:var(--brand-2);transition:transform .25s;font-weight:700}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a p{padding:0 1.15rem 1rem;margin:0}
+.faq-item.open .faq-a{max-height:400px}
+
+/* Action bar / interactions */
+.interaction-panel{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;padding:1rem 1.15rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+  margin-bottom:1.4rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.45rem 1rem;font-size:.9rem;cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.act.liked{background:#fdeaea;border-color:#e88;color:#c23b3b}
+.act.saved{background:#eaf5ea;border-color:#8dc98d;color:#2f7a3f}
+.act .badge{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:99;transition:transform .32s cubic-bezier(.2,.9,.3,1.3);
+  max-width:86vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,26,40,.6);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.5rem;box-shadow:var(--shadow-lg);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal h3{margin:0 0 .7rem;color:var(--brand);font-size:1.15rem}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.92rem;margin-bottom:.8rem;color:var(--ink);
+}
+
+/* Footer */
+.site-footer{background:#17243a;color:#c7d4e6;margin-top:2rem}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2rem,4vw,3rem) clamp(1rem,3vw,2rem);
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#a9bcd6;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:.84rem;padding:1rem;color:#8fa3bf;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:repeat(2,1fr)}
+  .article-wide{grid-template-columns:200px 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;gap:.15rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2,.grid-4,.feature-list{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .article-wide{grid-template-columns:1fr}
+  .article-wide img{height:200px}
+  .hero-stats{gap:1.1rem}
+  .footer-inner{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"javaphd学生",
+  "alternateName":"JAVA高清学生影音指南",
+  "url":"https://example.com/javaphd-student/",
+  "description":"javaphd学生专栏：面向学生群体的高清影视观看指南，涵盖便携设备适配、校园网络环境、片单推荐与观影习惯解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"javaphd学生",
+    "logo":"https://example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/javaphd-student/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"学生选择高清影视资源时应关注哪些参数？","acceptedAnswer":{"@type":"Answer","text":"重点关注分辨率、码率、编码格式与设备解码能力的匹配度，1080P 与 H.265 编码在多数学生机上更易获得流畅体验。"}},
+    {"@type":"Question","name":"校园网络环境下如何保证观影流畅？","acceptedAnswer":{"@type":"Answer","text":"优先选择低码率版本或提前离线缓存，避开晚间高峰时段，并留意宿舍 Wi-Fi 的并发限制。"}},
+    {"@type":"Question","name":"javaphd学生栏目是否会推荐具体下载站点？","acceptedAnswer":{"@type":"Answer","text":"栏目以观影方式与设备适配的科普解析为主，倡导通过正规授权渠道获取内容，不提供侵权资源入口。"}},
+    {"@type":"Question","name":"手机和平板观看高清影片如何省电？","acceptedAnswer":{"@type":"Answer","text":"降低屏幕峰值亮度、使用耳机替代外放、关闭后台同步，并优先选择本地播放可明显延长续航。"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">JH</span>javaphd学生
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">☰ 导航</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <a href="#top" aria-current="page">首页</a>
+      <a href="#guide">观影指南</a>
+      <a href="#picks">片单推荐</a>
+      <a href="#device">设备适配</a>
+      <a href="#news">校园资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-badge">学生影音 · 高清观影 · 设备适配</span>
+      <h1>javaphd学生：为校园生活打造的高清影视观看指南</h1>
+      <p>从宿舍 Wi-Fi 到地铁通勤，从笔记本到折叠屏手机，我们围绕学生真实的使用场景，整理高清影视资源的画质常识、播放参数、片单节奏与健康观影方法，帮助你把有限的流量和电量用在最值得的镜头里。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#picks">查看本周片单</a>
+        <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1080P</strong><span>主流适配分辨率</span></div>
+        <div><strong>H.265</strong><span>省流量编码方案</span></div>
+        <div><strong>4 大</strong><span>校园常见观看场景</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="学生在宿舍书桌前使用笔记本电脑观看高清影片的场景" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <h2>什么是真正的“高清”：学生必须先懂的画质常识</h2>
+      <p>很多同学把“文件大”等同于“画质好”，其实分辨率、码率、编码格式和片源本身质量共同决定了观看体验。理解这些基础概念，能让你在流量有限、设备性能不一的校园环境里少走很多弯路。</p>
+    </div>
+    <div class="feature-list">
+      <div class="feature">
+        <div class="num">01</div>
+        <h3>分辨率不是唯一标准</h3>
+        <p>1080P 并不必然优于 720P。原始片源、压缩方式和码率共同作用，低码率高分辨率的画面常出现涂抹与色块，反而不如扎实的高码率 720P 清晰。</p>
+      </div>
+      <div class="feature">
+        <div class="num">02</div>
+        <h3>码率决定流动感</h3>
+        <p>快速运动的镜头最考验码率。篮球比赛、动作场景在码率不足时会出现拖影，学生若在手机小屏观看，可选择小幅降低分辨率以换取更稳的码率。</p>
+      </div>
+      <div class="feature">
+        <div class="num">03</div>
+        <h3>编码格式影响耗电</h3>
+        <p>H.265 相比 H.264 能在相近画质下减少约三成体积，但需要设备具备解码能力。老旧机型强行播放高码率 H.265，容易出现卡顿和发热。</p>
+      </div>
+      <div class="feature">
+        <div class="num">04</div>
+        <h3>音频同样要匹配</h3>
+        <p>纪录片与音乐类内容对音轨质量敏感。使用耳机时，多声道下混为立体声的处理方式会影响听感，播放器设置里值得花一分钟调整。</p>
+      </div>
+      <div class="feature">
+        <div class="num">05</div>
+        <h3>屏幕素质拉开差距</h3>
+        <p>同样一部影片，在 OLED 屏幕与低分 LCD 上的观感差异明显。学生换机时，屏幕峰值亮度与色域覆盖比单纯的像素数字更值得关注。</p>
+      </div>
+      <div class="feature">
+        <div class="num">06</div>
+        <h3>字幕与画面比例</h3>
+        <p>宽银幕影片在竖屏设备上容易出现黑边，合理选择字幕样式与显示比例，能以更小的画面占用换取更舒适的阅读体验。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="band">
+      <div><strong>2000+</strong><span>校园影音调研样本</span></div>
+      <div><strong>6 类</strong><span>常见学生观看设备</span></div>
+      <div><strong>3 档</strong><span>不同流量套餐策略</span></div>
+      <div><strong>5 分钟</strong><span>掌握基础播放设置</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="picks">
+    <div class="section-head">
+      <h2>本周片单：按观看场景挑选的高清内容方向</h2>
+      <p>下面的片单并非资源下载入口，而是围绕不同类型内容的观看建议。你可以根据标签筛选，找到适合通勤、宿舍、自习后放松或小组讨论的观看方案。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <input type="search" id="pickSearch" placeholder="搜索片单、类型或设备关键词…" aria-label="搜索片单">
+      <button class="tag-btn active" type="button" data-filter="all">全部</button>
+      <button class="tag-btn" type="button" data-filter="通勤">通勤</button>
+      <button class="tag-btn" type="button" data-filter="宿舍">宿舍</button>
+      <button class="tag-btn" type="button" data-filter="学习">学习</button>
+      <button class="tag-btn" type="button" data-filter="大屏">大屏</button>
+    </div>
+    <p class="empty-hint" id="emptyHint" hidden>没有匹配的片单，试试其他关键词或切换标签。</p>
+
+    <div class="grid grid-3" id="pickGrid">
+      <article class="card" data-tags="通勤 宿舍">
+        <div class="card-media">
+          <span class="card-tag">通勤</span>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="地铁车厢内学生用手机观看短篇纪录片的通勤场景" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3>地铁通勤的短篇纪录片</h3>
+          <p>单集十五到二十五分钟，叙事完整、镜头节奏稳定，适合在信号时断时续的线路上离线播放，既不打断思路也不易疲惫。</p>
+          <div class="card-meta"><span class="chip">短时长</span><span>建议 720P</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="宿舍 大屏">
+        <div class="card-media">
+          <span class="card-tag">宿舍</span>
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="宿舍桌上连接投影仪播放自然纪录片的大屏观看画面" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3>周末宿舍的大屏自然纪实</h3>
+          <p>自然类纪录片对画面细节要求高，宿舍投影或外接显示器时，建议选择稳定的 1080P 片源，并关闭环境主灯减少反光。</p>
+          <div class="card-meta"><span class="chip">大屏优先</span><span>建议 1080P</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="学习">
+        <div class="card-media">
+          <span class="card-tag">学习</span>
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="学生在自习室用平板观看公开课视频并记录笔记" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3>公开课与学术讲座的回看方案</h3>
+          <p>课程类视频重在板书与字幕清晰度，播放倍速建议控制在一点二五倍以内，配合章节标记功能可显著提升复习效率。</p>
+          <div class="card-meta"><span class="chip">效率优先</span><span>建议 1080P</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="宿舍 通勤">
+        <div class="card-media">
+          <span class="card-tag">宿舍</span>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="夜间的宿舍桌面屏幕播放城市夜景题材影片" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3>夜间低亮度观影的配光技巧</h3>
+          <p>夜间在宿舍观看时，屏幕亮度过高会带来额外视觉负担。把亮度调到环境适配区间，并开启护眼模式，是更稳妥的选择。</p>
+          <div class="card-meta"><span class="chip">护眼</span><span>建议 720P</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="大屏 学习">
+        <div class="card-media">
+          <span class="card-tag">大屏</span>
+          <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=700&q=70" alt="小组同学围坐讨论并使用笔记本播放演示视频" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3>小组讨论中的视频演示环节</h3>
+          <p>课堂展示与社团分享常需临时播放素材。提前把文件转为通用编码并准备字幕文件，能避免现场解码失败带来的尴尬。</p>
+          <div class="card-meta"><span class="chip">现场演示</span><span>建议 H.264</span></div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="通勤 学习">
+        <div class="card-media">
+          <span class="card-tag">通勤</span>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="学生在公交车上佩戴耳机聆听播客与影音评论音频" loading="lazy" width="700" height="438">
+        </div>
+        <div class="card-body">
+          <h3>影音评论类音频的搭配收听</h3>
+          <p>先看正片再听评论，是很多影视爱好者喜欢的方式。音频体积小、抗弱网，适合在流量紧张的月底作为补充内容。</p>
+          <div class="card-meta"><span class="chip">省流量</span><span>音频优先</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt" id="device">
+    <div class="section-head">
+      <h2>设备适配：六类校园常见终端的播放策略</h2>
+      <p>学生的观看设备往往跨越多个价位段。下面的策略基于实际校园使用场景整理，涵盖画质设置、散热与续航的平衡方式。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="article-wide" style="margin-bottom:0">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=520&q=70" alt="轻薄笔记本电脑在宿舍书桌上播放高清影片的特写" loading="lazy" width="520" height="360">
+        <div class="body">
+          <h3>轻薄笔记本：解码与散热的平衡</h3>
+          <p>核显机型建议把播放硬解打开，并避免同时运行大型应用。长时间观看时垫高机身底部，可让风扇负载下降，画面也更稳定。</p>
+          <div class="meta"><span>硬解优先</span><span>1080P 稳妥</span></div>
+        </div>
+      </article>
+      <article class="article-wide" style="margin-bottom:0">
+        <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=520&q=70" alt="学生手持智能手机横屏观看高清影片" loading="lazy" width="520" height="360">
+        <div class="body">
+          <h3>安卓手机：码率与省电的取舍</h3>
+          <p>中端机在播放高码率 4K 时容易降频，选择 1080P 能保持帧率稳定。关闭后台同步与定位，单次观影续航可延长约两成。</p>
+          <div class="meta"><span>关闭后台</span><span>1080P 起</span></div>
+        </div>
+      </article>
+      <article class="article-wide" style="margin-bottom:0">
+        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=520&q=70" alt="平板电脑在图书馆桌面上播放学习类视频" loading="lazy" width="520" height="360">
+        <div class="body">
+          <h3>平板：图书馆里的静音方案</h3>
+          <p>公共空间观影务必佩戴耳机并开启字幕。屏幕比例接近 16:10 的机型播放宽银幕影片时，可适当放大画面以减少黑边干扰。</p>
+          <div class="meta"><span>耳机必备</span><span>字幕优先</span></div>
+        </div>
+      </article>
+      <article class="article-wide" style="margin-bottom:0">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=520&q=70" alt="宿舍内使用小尺寸投影仪在墙面投放影片画面" loading="lazy" width="520" height="360">
+        <div class="body">
+          <h3>宿舍投影：环境光决定观感</h3>
+          <p>投影类设备的画质高度依赖环境亮度。拉上遮光帘、选择浅色墙面，即使中等亮度机型也能获得可观的清晰度与对比表现。</p>
+          <div class="meta"><span>遮挡自然光</span><span>浅色墙面</span></div>
+        </div>
+      </article>
+      <article class="article-wide" style="margin-bottom:0">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=520&q=70" alt="折叠屏设备展开后观看高清影片的屏幕效果" loading="lazy" width="520" height="360">
+        <div class="body">
+          <h3>折叠屏：大屏比例的新选择</h3>
+          <p>接近方屏的折叠屏在播放传统宽银幕内容时会留有较大黑边，选择适配比例的纪录片或竖版短视频能更好利用屏幕面积。</p>
+          <div class="meta"><span>比例适配</span><span>避免拉伸</span></div>
+        </div>
+      </article>
+      <article class="article-wide" style="margin-bottom:0">
+        <img src="https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?auto=format&fit=crop&w=520&q=70" alt="学生在宿舍使用头戴式设备体验沉浸式影音内容" loading="lazy" width="520" height="360">
+        <div class="body">
+          <h3>头戴设备：沉浸体验的时间控制</h3>
+          <p>沉浸感强的设备单次使用不宜过长，建议每四十分钟休息一次。学生群体尤其需要留意用眼间隔与颈部姿态的舒适度。</p>
+          <div class="meta"><span>限时使用</span><span>注意休息</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-head">
+      <h2>校园影音观察：近期值得关注的内容趋势</h2>
+      <p>影像消费方式在校园里变化很快。以下观察来自公开信息与日常讨论，帮助你用更省力的方式了解行业动向。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>低码率高清逐渐成为主流选择</h3>
+        <p>随着编码效率提升，越来越多的内容方开始提供体积更小的 1080P 版本。对流量紧张的学生而言，这意味着同等流量下可以观看更多内容，但也要留意压缩过度带来的细节损失。</p>
+      </div>
+      <div class="step">
+        <h3>校园网络晚间高峰的压力更加明显</h3>
+        <p>晚间八点到十一点是宿舍网络最拥挤的时段，直播与在线播放同时并发。提前缓存、错峰观看正在成为不少同学的固定习惯，也更加节能。</p>
+      </div>
+      <div class="step">
+        <h3>字幕质量重新受到重视</h3>
+        <p>机翻字幕的问题在非英语内容中尤为突出。选择带有人工校对字幕的版本，对理解剧情和积累语言能力都有实际帮助，也更能体会原片语气。</p>
+      </div>
+      <div class="step">
+        <h3>影音内容与学习场景加速融合</h3>
+        <p>公开课、讲座回放与纪录片正被更多学生纳入学习计划。对这类内容来说，章节标记、倍速与字幕的组合使用，正在成为高效学习的通用技能。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact">
+    <div class="section-head">
+      <h2>关于 javaphd学生 栏目</h2>
+      <p>我们坚持做“讲清楚原理”的影音内容科普，帮助学生在有限的设备与流量条件下，获得稳定、清晰、可持续的观看体验。</p>
+    </div>
+
+    <div class="interaction-panel">
+      <button class="act" type="button" id="likeBtn" aria-pressed="false">👍 点赞 <span class="badge" id="likeCount">128</span></button>
+      <button class="act" type="button" id="saveBtn" aria-pressed="false">🔖 收藏本页</button>
+      <button class="act" type="button" id="copyBtn">🔗 复制链接</button>
+      <button class="act" type="button" id="shareBtn">📤 分享给同学</button>
+      <button class="act" type="button" id="reportBtn">🚩 反馈建议</button>
+      <button class="act" type="button" id="submitBtn">✍️ 投稿入口</button>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="feature">
+        <div class="num">A</div>
+        <h3>内容原则</h3>
+        <p>只讨论观看方法、参数设置与设备策略，不提供任何侵权资源入口，倡导通过正规授权渠道获取影视内容。</p>
+      </div>
+      <div class="feature">
+        <div class="num">B</div>
+        <h3>素材说明</h3>
+        <p>页面配图用于示意校园观影场景，与具体影视作品无直接关联，仅作视觉辅助与氛围呈现使用。</p>
+      </div>
+      <div class="feature">
+        <div class="num">C</div>
+        <h3>更新节奏</h3>
+        <p>栏目按周整理片单方向与设备策略，遇开学季、考试月会推出对应的专题内容，方便学生按自身作息安排。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <h2>常见问题解答</h2>
+      <p>点击问题即可展开查看答案，以下是学生们最常提出的几类疑问。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">学生选择高清影视资源时应关注哪些参数？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>重点关注分辨率、码率、编码格式与设备解码能力的匹配度。1080P 与 H.265 编码在多数学生机型上更容易获得流畅体验，同时也要留意片源本身是否为高质量母版。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">校园网络环境下如何保证观影流畅？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>优先选择码率适中的版本或提前离线缓存，避开晚间高峰时段，并留意宿舍 Wi-Fi 的并发连接限制。如遇卡顿，可先降低分辨率再尝试切换播放器。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">javaphd学生栏目是否会推荐具体下载站点？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>栏目以观影方式与设备适配的科普解析为主，倡导通过正规授权渠道获取内容，不提供任何侵权资源入口，也不代为索要片源。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机和平板观看高清影片如何省电？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>降低屏幕峰值亮度、使用耳机替代外放、关闭后台同步与定位，并优先选择本地播放，通常可以明显延长续航时间。长时间观看时也建议间歇休息。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何在公共空间观看时不影响他人？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>佩戴耳机、开启字幕、调低屏幕亮度并避免外放，是最基本的三件事。在图书馆、自习室等安静场所，建议进一步缩短观看时长，保持专注环境。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>javaphd学生</h4>
+      <p style="font-size:.9rem;color:#a9bcd6;margin:.2rem 0 0">面向学生群体的高清影视观看指南与设备适配解析，专注校园影音体验的理性讨论。</p>
+    </div>
+    <div>
+      <h4>栏目导航</h4>
+      <ul>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#picks">片单推荐</a></li>
+        <li><a href="#device">设备适配</a></li>
+        <li><a href="#news">校园资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容与合规</h4>
+      <ul>
+        <li><a href="#contact">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">内容原则</a></li>
+        <li><a href="#top">回到页首</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>友情提示</h4>
+      <ul>
+        <li>按时休息，注意用眼</li>
+        <li>优先正规授权渠道</li>
+        <li>合理安排学习与娱乐</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 javaphd学生 · 校园影音观看指南 · 页面内容为科普性说明，不构成任何资源获取指引</div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+    <div class="close-row">
+      <button class="act" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalOk">确认</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 片单搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('pickSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase() + ' ' + tags.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.icon').textContent = open ? '×' : '＋';
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseCount = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseCount + 1 : baseCount;
+    showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+  });
+
+  /* ---------- 收藏 ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.innerHTML = saved ? '🔖 已收藏' : '🔖 收藏本页';
+    showToast(saved ? '已收藏本页，可在浏览器收藏夹查看' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {
+      title: 'javaphd学生 · 高清影视观看指南',
+      text: '一份面向学生群体的高清影视观看与设备适配指南，推荐给同学一起看看。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('分享已完成');
+      }).catch(function(){
+        showToast('已取消分享');
+      });
+    }else{
+      showToast('当前浏览器不支持系统分享，可点击“复制链接”后发送给同学');
+    }
+  });
+
+  /* ---------- 弹窗（反馈 / 投稿） ---------- */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalAction = null;
+
+  function openModal(title, bodyHtml, okText, onOk){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = bodyHtml;
+    modalOk.textContent = okText || '确认';
+    modalAction = onOk || null;
+    mask.classList.add('show');
+    modalCancel.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    modalAction = null;
+  }
+  modalCancel.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('show')) closeModal(); });
+  modalOk.addEventListener('click', function(){
+    var cb = modalAction;
+    closeModal();
+    if(typeof cb === 'function') cb();
+  });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal(
+      '反馈建议',
+      '<p>如果本页内容有错误、设备策略表述不清或体验问题，欢迎告诉我们。</p>' +
+      '<textarea id="reportText" rows="4" placeholder="请描述你遇到的问题或建议…"></textarea>',
+      '提交反馈',
+      function(){
+        var t = document.getElementById('reportText');
+        var val = t ? t.value.trim() : '';
+        if(!val){ showToast('请先填写反馈内容'); return; }
+        showToast('反馈已提交，感谢你的建议');
+      }
+    );
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal(
+      '投稿入口',
+      '<p>欢迎分享你的校园观影经验、设备适配技巧或片单思路。</p>' +
+      '<input id="submitTitle" type="text" placeholder="投稿标题，例如：宿舍投影的亮度调整心得">' +
+      '<textarea id="submitBody" rows="4" placeholder="简要描述你的内容方向与亮点…"></textarea>',
+      '提交投稿',
+      function(){
+        var t = document.getElementById('submitTitle');
+        var b = document.getElementById('submitBody');
+        var ok = t && b && t.value.trim() && b.value.trim();
+        if(!ok){ showToast('标题与简介都填写后才能提交'); return; }
+        showToast('投稿已提交，编辑会在三个工作日内回复');
+      }
+    );
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    if(id && id.charAt(0) === '#'){ return document.querySelector(id); }
+    return null;
+  });
+  function highlight(){
+    var y = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= y){ current = i; }
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current){ a.setAttribute('aria-current','page'); }
+      else{ a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
