@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴躁妹妹csgo暴躁少女_暴躁妹妹CSGO教学_暴躁少女游戏日常</title>
+<meta name="description" content="暴躁妹妹csgo暴躁少女官方主页，分享暴躁妹妹CSGO教学、暴躁少女射击技巧、枪械压枪训练与直播日常，带你了解暴躁妹妹的风格与游戏理念。">
+<meta name="keywords" content="暴躁妹妹csgo,暴躁少女,暴躁妹妹CSGO教学,暴躁少女游戏日常,CSGO压枪技巧">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e14a6b;
+  --brand-2:#ff8a5c;
+  --brand-dark:#b3274a;
+  --ink:#1d2333;
+  --ink-2:#4b5368;
+  --line:#e3e7f0;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,35,51,.08);
+  --container:1180px;
+  --base:1rem;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:var(--base);
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800}
+p{margin:0 0 1em}
+.wrap{width:92%;max-width:var(--container);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999}
+.skip:focus{left:12px;top:12px;border-radius:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,247,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:900;font-size:1.18rem;letter-spacing:.02em;
+  color:var(--ink);
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(225,74,107,.35);
+}
+.logo .brand-text{color:var(--brand-dark)}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;
+  background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .6rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle:focus-visible{outline:3px solid rgba(225,74,107,.4);outline-offset:2px}
+.site-nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.site-nav a:hover{background:#fff;color:var(--brand-dark);box-shadow:var(--shadow)}
+.site-nav a.active{background:var(--brand);color:#fff}
+.site-nav a:focus-visible{outline:3px solid rgba(225,74,107,.4);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% 8%,rgba(255,138,92,.20),transparent 60%),
+    radial-gradient(680px 380px at 6% 90%,rgba(225,74,107,.18),transparent 60%),
+    linear-gradient(180deg,#fff 0%,#f6f7fb 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--brand);display:inline-block}
+h1{font-size:clamp(1.9rem,4.2vw,3.05rem);letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:34em;margin-top:1rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;white-space:nowrap;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(225,74,107,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(225,74,107,.42)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(225,74,107,.45);outline-offset:3px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:30rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 24px 60px rgba(29,35,51,.18)}
+.hero-badge{
+  position:absolute;left:-.4rem;bottom:1.4rem;
+  background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.6rem;font-size:.86rem;font-weight:700;
+  border:1px solid var(--line);
+}
+.hero-badge .dot{width:.65rem;height:.65rem;border-radius:50%;background:#37c07a;box-shadow:0 0 0 4px rgba(55,192,122,.18)}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .tag{
+  font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--brand);display:block;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2.05rem)}
+.section-head p{color:var(--ink-2);margin-top:.7rem}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(29,35,51,.14);border-color:#f0c5d1}
+.card .ico{
+  width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(225,74,107,.14),rgba(255,138,92,.18));
+  color:var(--brand-dark);font-weight:900;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:0 18px 44px rgba(29,35,51,.14)}
+.split ul{margin-top:1rem;display:grid;gap:.7rem}
+.split li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.split li::before{
+  content:"✓";flex:0 0 auto;width:1.45rem;height:1.45rem;border-radius:50%;
+  background:rgba(225,74,107,.12);color:var(--brand-dark);font-size:.8rem;font-weight:900;
+  display:grid;place-items:center;margin-top:.18rem;
+}
+
+/* Training / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(225,74,107,.28)}
+.chip:focus-visible{outline:3px solid rgba(225,74,107,.4);outline-offset:2px}
+.train-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.2rem}
+.train-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column;
+}
+.train-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(29,35,51,.14)}
+.train-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1f8}
+.train-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.train-card:hover .thumb img{transform:scale(1.06)}
+.train-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.train-card .lvl{
+  align-self:flex-start;font-size:.75rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+  background:rgba(255,138,92,.16);color:#b3541f;
+}
+.train-card h3{font-size:1.02rem}
+.train-card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.train-card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:.8rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-2)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:rgba(225,74,107,.12);border-color:var(--brand);color:var(--brand-dark)}
+.like-btn:focus-visible{outline:3px solid rgba(225,74,107,.4);outline-offset:2px}
+.empty-note{display:none;padding:1rem;border-radius:12px;background:#fff;border:1px dashed var(--line);color:var(--ink-2);font-size:.92rem}
+.empty-note.show{display:block}
+
+/* Story / timeline */
+.timeline{position:relative;margin-top:1.4rem;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.timeline-item{position:relative;padding-bottom:1.5rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.32rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline-item time{font-size:.82rem;font-weight:800;color:var(--brand-dark)}
+.timeline-item h3{font-size:1.02rem;margin:.25rem 0 .35rem}
+.timeline-item p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* Quote */
+.quote-band{
+  background:linear-gradient(135deg,#1d2333,#2b3350);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;position:relative;overflow:hidden;
+}
+.quote-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(225,74,107,.55),transparent 70%);
+}
+.quote-band h2{font-size:clamp(1.3rem,2.6vw,1.85rem);max-width:26em}
+.quote-band p{color:rgba(255,255,255,.78);margin-top:.9rem;max-width:40em}
+.quote-band .by{margin-top:1.3rem;font-weight:800;color:var(--brand-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:800;color:var(--ink);cursor:pointer;display:flex;gap:.9rem;align-items:center;justify-content:space-between;
+  font-family:inherit;
+}
+.faq button:hover{color:var(--brand-dark)}
+.faq button:focus-visible{outline:3px solid rgba(225,74,107,.4);outline-offset:-3px}
+.faq .sign{flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:8px;background:rgba(225,74,107,.12);color:var(--brand-dark);display:grid;place-items:center;font-weight:900;transition:.25s}
+.faq.open .sign{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq .answer{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq .answer p{padding:0 1.2rem 1.15rem;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* CTA + footer */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-radius:24px;
+  padding:2.4rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+.cta p{color:rgba(255,255,255,.9);margin-top:.7rem}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:transparent}
+.cta .actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+.site-footer{background:#fff;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{font-size:.95rem;margin-bottom:.8rem}
+.footer-grid p,.footer-grid a{font-size:.9rem;color:var(--ink-2)}
+.footer-grid a:hover{color:var(--brand-dark)}
+.footer-grid ul{display:grid;gap:.45rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:var(--ink-2);
+}
+.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 10px 24px rgba(225,74,107,.38);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:focus-visible{outline:3px solid rgba(225,74,107,.5);outline-offset:3px}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1d2333;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(0,0,0,.24);opacity:0;pointer-events:none;transition:.25s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta{grid-template-columns:1fr}
+  .cta .actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  :root{--base:.97rem}
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-flex}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .site-nav.open{max-height:26rem}
+  .site-nav ul{flex-direction:column;padding:.6rem 4%}
+  .site-nav a{padding:.75rem .6rem;border-bottom:1px solid var(--line);border-radius:0}
+  .site-nav a.active{background:none;color:var(--brand-dark)}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .stat b{font-size:1.1rem}
+  section{padding:2.4rem 0}
+  .quote-band,.cta{padding:1.8rem 1.3rem;border-radius:18px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%}
+  .hero-badge{left:.5rem;bottom:.7rem;font-size:.78rem;padding:.55rem .7rem}
+  .stat span{font-size:.74rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="暴躁妹妹csgo暴躁少女 首页">
+      <span class="mark" aria-hidden="true">爆</span>
+      <span>暴躁妹妹<span class="brand-text">csgo暴躁少女</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于她</a></li>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#training">实战训练</a></li>
+        <li><a href="#growth">成长轨迹</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026 赛季 · 暴躁少女实况栏目</span>
+        <h1>暴躁妹妹csgo暴躁少女：<br>把火气变成<em>节奏</em>的实战玩家</h1>
+        <p class="lead">暴躁妹妹csgo暴躁少女不是一个“只会喊”的梗，而是一套被反复打磨的实战方法论。暴躁少女用高强度的沟通、极快的决策和几乎不讲道理的残局处理，让暴躁妹妹CSGO教学成为许多新人上分的起点。这里记录暴躁妹妹csgo暴躁少女的枪法细节、地图理解与直播日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#training">查看实战训练</a>
+          <a class="btn btn-ghost" href="#style">读懂她的风格</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.4亿</b><span>场均伤害参考</span></div>
+          <div class="stat"><b>68%</b><span>残局翻盘率</span></div>
+          <div class="stat"><b>420+</b><span>暴躁少女教学场</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80" alt="暴躁妹妹csgo暴躁少女在昏暗的电脑桌前专注进行CSGO对局" width="1200" height="800" loading="eager">
+        <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>暴躁少女 · 每晚 20:00 开播</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">About Her</span>
+        <h2>暴躁妹妹csgo暴躁少女是谁</h2>
+        <p>暴躁妹妹csgo暴躁少女用极其鲜明的性格标签，重新定义了“情绪型玩家”的上限。她的暴躁少女形象并非无意义的宣泄，而是把每一局对战的压力转成可被复用的判断：谁该先动、谁该换位、谁该顶在门口当第一枪。了解暴躁妹妹csgo暴躁少女，需要先看懂她如何把情绪当成信息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>沟通先行</h3>
+          <p>暴躁妹妹csgo暴躁少女的麦克风几乎从不断线。她认为暴躁少女的语速与信息密度必须匹配对局节奏，报点要短、要准、要带方向与人数，宁可多喊一句也不要沉默三秒。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>情绪可控</h3>
+          <p>所谓暴躁少女，是把临界点握在自己手里。暴躁妹妹会在连丢两分后主动喊一次“深呼吸”，用固定的口令把自己拉回节奏，避免暴躁变成失误。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>细节可复盘</h3>
+          <p>暴躁妹妹CSGO教学最被称道的部分，是每场结束后的三十秒复盘：暴躁妹妹只讲两个关键决策点，暴躁少女的观众能立刻照着改。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1000&q=80" alt="暴躁少女使用的键盘与鼠标特写，桌面整洁并带有粉色灯光" width="1000" height="700" loading="lazy">
+        </figure>
+        <div>
+          <h2>她的日常：三小时训练与一场直播</h2>
+          <p>暴躁妹妹csgo暴躁少女的日程被切成清晰的块：上午是压枪与移动练习，下午是地图走位与投掷物点位，晚上才进入直播对局。暴躁少女坚持一件事——训练时不打排位，打排位时不练枪，避免把练习动作带进实战节奏。</p>
+          <ul>
+            <li>热身十五分钟：固定准星放置与短点射节奏，暴躁妹妹强调“准星不许飘”。</li>
+            <li>二十分钟地图跑图：暴躁少女会逐条巡检常用通道与架枪位。</li>
+            <li>三十分钟投掷物：闪光、烟雾与燃烧瓶的落点被逐格校准。</li>
+            <li>复盘一条：每场只改一个习惯，暴躁妹妹CSGO教学的核心理念。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="style" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Style</span>
+        <h2>暴躁妹妹csgo暴躁少女的风格解析</h2>
+        <p>暴躁少女的“暴躁”其实由四层结构组成：压枪的硬、决策的狠、沟通的密、心态的稳。暴躁妹妹csgo暴躁少女把这四层按顺序叠起来，才形成了观众眼中的标志性风格。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>枪法层：压枪只留三段</h3>
+          <p>暴躁妹妹csgo暴躁少女的压枪不追求满屏弹道，而是把连射切成三段可控节奏：前五发稳定、六到十发收力、之后转点射。暴躁少女认为，能持续输出的枪法比一次爆发更重要，这也是暴躁妹妹CSGO教学里被反复提及的要点。</p>
+        </article>
+        <article class="card">
+          <h3>决策层：先定“谁先动”</h3>
+          <p>每一个回合开始前，暴躁妹妹csgo暴躁少女都会问一句“谁先动”。暴躁少女把首动的责任明确到人，避免全队同时探头或被同时压制。暴躁妹妹的教学里，这一句比任何战术图都有用。</p>
+        </article>
+        <article class="card">
+          <h3>沟通层：三词报点法</h3>
+          <p>暴躁少女规定报点不超过三个词：方位、人数、状态。暴躁妹妹csgo暴躁少女用这套三词法把语音压到最短，让暴躁少女的队友在零点五秒内完成理解，这也成了暴躁妹妹CSGO教学的招牌动作。</p>
+        </article>
+        <article class="card">
+          <h3>心态层：允许生气，禁止摆烂</h3>
+          <p>暴躁妹妹csgo暴躁少女从不否认挫败感，暴躁少女会允许自己在语音里抱怨一句，但紧接着必须给出下一步打法。暴躁妹妹把这条写进每场直播的开场白，也写进暴躁妹妹CSGO教学的第一课。</p>
+        </article>
+      </div>
+      <div style="margin-top:2rem;padding:1.4rem 1.6rem;border-radius:16px;background:linear-gradient(135deg,rgba(225,74,107,.08),rgba(255,138,92,.10));border:1px solid #f4d6de">
+        <p style="margin:0;font-size:.96rem;color:var(--ink-2)"><strong style="color:var(--brand-dark)">要点提示：</strong>暴躁妹妹csgo暴躁少女的风格并不依赖高灵敏度，暴躁少女反而把常见灵敏度压到中低区间，用更稳的手部控制换取持续命中。观众想问暴躁妹妹CSGO教学为什么看起来“很猛”，答案往往在稳，而不在快。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="training">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Training</span>
+        <h2>暴躁少女实战训练清单</h2>
+        <p>下面这份清单按暴躁少女的日常训练节奏整理，可按主题筛选。每张卡片都对应暴躁妹妹csgo暴躁少女在直播中讲过的具体做法，点击心形标记可以收藏你正在练的项目。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="训练项目筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="aim" role="tab" aria-selected="false">枪法</button>
+        <button class="chip" data-filter="move" role="tab" aria-selected="false">身法</button>
+        <button class="chip" data-filter="utility" role="tab" aria-selected="false">投掷物</button>
+        <button class="chip" data-filter="mind" role="tab" aria-selected="false">心态</button>
+      </div>
+      <div class="train-grid" id="trainGrid">
+        <article class="train-card" data-cat="aim">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=80" alt="暴躁妹妹CSGO教学中的准星定位练习画面" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="lvl">难度 中等</span>
+            <h3>九十度转身点射</h3>
+            <p>暴躁少女常用练习：在训练图里贴着墙角，随机转身九十度后完成一发点射，连续二十次不失误再进入下一组。</p>
+            <div class="meta"><span>约 12 分钟 / 组</span><button class="like-btn" data-likes="318">♥ 318</button></div>
+          </div>
+        </article>
+        <article class="train-card" data-cat="move">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=80" alt="暴躁少女进行CSGO急停与拉枪身法训练" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="lvl">难度 基础</span>
+            <h3>急停与拉枪衔接</h3>
+            <p>暴躁妹妹csgo暴躁少女要求急停后五十毫秒内完成第一枪。暴躁少女的提示是：不要等站稳，注意力放在准星落点。</p>
+            <div class="meta"><span>约 10 分钟 / 组</span><button class="like-btn" data-likes="274">♥ 274</button></div>
+          </div>
+        </article>
+        <article class="train-card" data-cat="utility">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=80" alt="暴躁妹妹CSGO教学中的烟雾与闪光投掷物点位练习" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="lvl">难度 进阶</span>
+            <h3>闪光弹双人配合</h3>
+            <p>暴躁少女把闪光分成“自己闪”和“队友闪”两套。暴躁妹妹建议先固定自己闪，再练队友闪，避免节奏混乱。</p>
+            <div class="meta"><span>约 15 分钟 / 组</span><button class="like-btn" data-likes="201">♥ 201</button></div>
+          </div>
+        </article>
+        <article class="train-card" data-cat="aim">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=80" alt="暴躁少女在显示器前进行压枪节奏训练" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="lvl">难度 中等</span>
+            <h3>三十发压枪分段</h3>
+            <p>暴躁妹妹csgo暴躁少女把弹匣切成三段练习，暴躁少女强调后十发不追弹道，改用点射收尾，减少不必要的暴露。</p>
+            <div class="meta"><span>约 8 分钟 / 组</span><button class="like-btn" data-likes="356">♥ 356</button></div>
+          </div>
+        </article>
+        <article class="train-card" data-cat="mind">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=800&q=80" alt="暴躁少女在直播前的深呼吸与心态调整" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="lvl">难度 基础</span>
+            <h3>连败后的三秒重启</h3>
+            <p>暴躁妹妹csgo暴躁少女在连丢两分后固定做三秒重启：呼气、报一句“我来动”、重新确认站位。暴躁少女说这是最省分的习惯。</p>
+            <div class="meta"><span>每局适用</span><button class="like-btn" data-likes="412">♥ 412</button></div>
+          </div>
+        </article>
+        <article class="train-card" data-cat="move">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="暴躁妹妹CSGO教学中的通道巡检与架枪位选择" width="800" height="500" loading="lazy"></div>
+          <div class="body">
+            <span class="lvl">难度 进阶</span>
+            <h3>通道巡检与换位</h3>
+            <p>暴躁少女习惯在回合前三十秒完成两次换位。暴躁妹妹csgo暴躁少女认为，被预瞄的位置没有价值，换位比硬架更划算。</p>
+            <div class="meta"><span>约 18 分钟 / 组</span><button class="like-btn" data-likes="189">♥ 189</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">这个主题下暂时没有匹配的训练项目，换一个标签试试看。</p>
+    </div>
+  </section>
+
+  <section id="growth" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Timeline</span>
+        <h2>暴躁少女的成长轨迹</h2>
+        <p>从被吐槽“太吵”到成为暴躁少女的标杆，暴躁妹妹csgo暴躁少女用几年时间把标签变成了方法。以下节点均为暴躁妹妹公开分享过的阶段记录。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>2023 年春</time>
+          <h3>第一次被叫做暴躁少女</h3>
+          <p>暴躁妹妹在一场排位里连续三次喊出同样的报点，队友笑称“太暴躁了”。暴躁少女把这个称呼留下来，并开始记录自己的语音节奏，试图找到既不吵又足够快的报点方式。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2023 年冬</time>
+          <h3>固定三词报点法</h3>
+          <p>暴躁妹妹csgo暴躁少女整理出方位、人数、状态的三词报点法，暴躁少女在直播中公开演示。此后暴躁妹妹CSGO教学的核心内容确定下来，观众反馈是最容易上手的一部分。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2024 年夏</time>
+          <h3>暴躁少女训练营开课</h3>
+          <p>面对“只会喊不会打”的质疑，暴躁妹妹用一整季的压枪与急停训练回应。暴躁少女没有回避争议，而是把每日训练表贴在直播间，让观众一起跟练。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2025 年</time>
+          <h3>风格体系成型</h3>
+          <p>暴躁妹妹csgo暴躁少女的“暴躁但不摆烂”成为直播间标语。暴躁少女把情绪管理写进教学内容，暴躁妹妹csgo暴躁少女开始被更多新人当作入门参考。</p>
+        </div>
+        <div class="timeline-item">
+          <time>2026 年 12 月</time>
+          <h3>当前阶段</h3>
+          <p>暴躁少女正在完善一套面向新手的十二节训练计划，暴躁妹妹把重点放在“可复制的细节”上。暴躁妹妹csgo暴躁少女希望每个观众离开直播时，都带走一个能立刻改的动作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="quote-band">
+        <h2>“暴躁不是问题，沉默才是。”</h2>
+        <p>暴躁妹妹csgo暴躁少女在每一场直播开场都会重复这句话。暴躁少女相信，队友不需要完美无缺的指挥，而需要一个在混乱里仍然愿意开口的人。暴躁妹妹csgo暴躁少女把这种坚持做成了习惯，也把它变成了暴躁妹妹CSGO教学最容易被记住的一句。</p>
+        <div class="by">— 暴躁妹妹 · 暴躁少女</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于暴躁妹妹csgo暴躁少女的常见问题</h2>
+        <p>这里汇总了观众最常提问的内容，覆盖暴躁妹妹CSGO教学的入门、装备与心态等方面。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button aria-expanded="false">暴躁妹妹csgo暴躁少女适合零基础新手吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>适合。暴躁妹妹CSGO教学从最基础的准星放置与短点射开始，暴躁少女不会一上来就讲复杂战术。暴躁妹妹建议新手先把贴墙、急停与三词报点练熟，再进入排位对局。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">暴躁少女为什么说话那么快？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>暴躁妹妹csgo暴躁少女的语速是为了匹配报点窗口。暴躁少女坚持在零点五秒内说清方位、人数与状态。暴躁妹妹csgo暴躁少女也会在休闲模式里放慢语速，方便观众跟读。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">暴躁妹妹CSGO教学需要专门外设吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>不需要。暴躁妹妹csgo暴躁少女多次强调，鼠标垫与灵敏度的一致性比器材贵不贵更重要。暴躁少女建议先把灵敏度固定两周，再考虑更换设备，避免频繁调整带来肌肉记忆混乱。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">暴躁少女的情绪管理方法真的有用吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>暴躁妹妹csgo暴躁少女的做法很朴素：允许抱怨一句，但必须在三秒内给出下一步行动。暴躁少女认为情绪本身会消耗注意力，把它转化成明确的指令，反而能减少失误。</p></div>
+        </div>
+        <div class="faq">
+          <button aria-expanded="false">如何跟随暴躁妹妹的训练计划？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="answer"><p>暴躁妹妹csgo暴躁少女建议按“热身、枪法、身法、投掷物、复盘”的顺序进行，每天控制在四十分钟内。暴躁少女提醒不要同时练太多项目，先把一个动作练到不用思考再换下一项。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入暴躁少女的训练营</h2>
+          <p>每周三晚八点，暴躁妹妹csgo暴躁少女会在直播里公开一份训练清单，暴躁少女会现场演示每个动作的标准做法。暴躁妹妹csgo暴躁少女欢迎新老观众带着问题来，暴躁少女会用最直接的方式讲清楚。</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-ghost" href="#training">先看训练清单</a>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="margin-bottom:.8rem">
+          <span class="mark" aria-hidden="true">爆</span>
+          <span>暴躁妹妹<span class="brand-text">csgo暴躁少女</span></span>
+        </div>
+        <p>暴躁妹妹csgo暴躁少女专注分享暴躁妹妹CSGO教学、暴躁少女射击训练与直播日常，帮助玩家把情绪转成节奏，把细节练成习惯。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于她</a></li>
+          <li><a href="#style">风格解析</a></li>
+          <li><a href="#training">实战训练</a></li>
+          <li><a href="#growth">成长轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门内容</h4>
+        <ul>
+          <li><a href="#training">暴躁妹妹CSGO教学</a></li>
+          <li><a href="#style">暴躁少女三词报点法</a></li>
+          <li><a href="#faq">新手常见问题</a></li>
+          <li><a href="#join">训练营报名</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目信息</h4>
+        <ul>
+          <li><a href="#top">直播时间 20:00</a></li>
+          <li><a href="#about">训练日程</a></li>
+          <li><a href="#growth">阶段记录</a></li>
+          <li><button class="copy-btn" id="copyLink">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暴躁妹妹csgo暴躁少女 · 品牌官方主页</span>
+      <span>内容仅供学习交流，请文明游戏、理性对待胜负。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "暴躁妹妹csgo暴躁少女",
+  "alternateName": ["暴躁妹妹", "暴躁少女"],
+  "description": "暴躁妹妹csgo暴躁少女官方主页，分享暴躁妹妹CSGO教学、暴躁少女射击技巧、枪械压枪训练与直播日常。",
+  "url": "https://example.com/",
+  "foundingDate": "2023",
+  "slogan": "暴躁不是问题，沉默才是。",
+  "knowsAbout": ["CSGO教学", "压枪训练", "三词报点法", "心态管理"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "暴躁妹妹csgo暴躁少女",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"暴躁妹妹csgo暴躁少女适合零基础新手吗？","acceptedAnswer":{"@type":"Answer","text":"适合。暴躁妹妹CSGO教学从最基础的准星放置与短点射开始，新手可先把贴墙、急停与三词报点练熟。"}},
+    {"@type":"Question","name":"暴躁少女为什么说话那么快？","acceptedAnswer":{"@type":"Answer","text":"暴躁妹妹csgo暴躁少女的语速是为了匹配报点窗口，坚持在零点五秒内说清方位、人数与状态。"}},
+    {"@type":"Question","name":"暴躁妹妹CSGO教学需要专门外设吗？","acceptedAnswer":{"@type":"Answer","text":"不需要。暴躁妹妹csgo暴躁少女强调鼠标垫与灵敏度的一致性比器材价格更重要。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 导航高亮随滚动更新 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  window.addEventListener('load', updateActive);
+
+  /* 3. 训练项目标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.train-card'));
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.dataset.cat === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyNote.classList.toggle('show', visible === 0);
+      toast('已筛选：' + chip.textContent.trim() + '（' + visible + ' 项）');
+    });
+  });
+
+  /* 4. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.likes, 10);
+      var num = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + num;
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq').forEach(function(item, i){
+    var btn = item.querySelector('button');
+    var answer = item.querySelector('.answer');
+    btn.setAttribute('aria-expanded','false');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        answer.style.maxHeight = '0px';
+        btn.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 7. 复制链接 Toast */
+  var copyLink = document.getElementById('copyLink');
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ fallback(text, okMsg); });
+    }else{ fallback(text, okMsg); }
+  }
+  function fallback(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  copyLink.addEventListener('click', function(){
+    copyText(location.href, '页面链接已复制，快去分享给队友吧');
+  });
+
+  /* 8. 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    }else{
+      copyText(location.href, '已复制分享链接，快发给你的开黑队友');
+    }
+  });
+})();
+</script>
+</body>
+</html>
